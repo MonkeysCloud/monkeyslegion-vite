@@ -23,7 +23,7 @@ final class ViteService
         private readonly string $publicPath,
         private readonly bool $isDevMode = false,
         ?string $devServerUrl = null,
-        string $buildDir = 'assets/build',
+        string $buildDir = 'build',
     ) {
         $this->devServerUrl = $devServerUrl ?? 'http://localhost:5173';
         $this->buildDir = $buildDir;
